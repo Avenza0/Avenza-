@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00f0ff">
+  <meta name="description" content="Avenza AI privacy policy.">
+  <title>Privacy Policy · Avenza AI</title>
+  <style>
+    :root { color-scheme: dark; --bg: #05070a; --panel: #0b1118; --line: #1b2b35; --cyan: #00f0ff; --text: #e8f4f6; --muted: #a0afb4; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; padding: 26px 18px; color: var(--text); background: radial-gradient(ellipse at 50% 0, #10202a, var(--bg) 42rem); }
+    main { width: min(100%, 740px); margin: 0 auto; }
+    header { display: flex; align-items: center; justify-content: space-between; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+    .brand { color: var(--cyan); font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 { margin: 38px 0 8px; font-size: clamp(28px, 7vw, 42px); letter-spacing: -.04em; }
+    .updated { color: var(--muted); font-size: 12px; }
+    .policy { margin-top: 26px; padding: 24px; border: 1px solid var(--line); border-radius: 18px; background: #091118db; }
+    h2 { margin: 25px 0 8px; color: #d7fafd; font-size: 17px; }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--muted); font-size: 14px; line-height: 1.75; }
+    ul { padding-left: 20px; }
+    .callout { padding: 12px 14px; border-left: 2px solid var(--cyan); color: var(--muted); background: #0a1a20; font-size: 13px; line-height: 1.65; }
+    footer { margin: 20px 0 8px; color: var(--muted); text-align: center; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><span class="brand">Avenza AI</span><a href="./index.html">Back to app</a></header>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Avenza AI · Effective December 23, 2026</p>
+    <article class="policy">
+      <h2>At a glance</h2>
+      <p>Avenza AI is a static Progressive Web App. It has no developer-operated application server, analytics, advertising, or account system. The app does not send personal data to an Avenza developer server.</p>
+      <div class="callout">Your GitHub token and Digital Twin data are stored in this browser’s localStorage on your device. They are not transmitted to Avenza-operated servers. This is local browser storage, not an encrypted vault: other scripts running in the same page origin and people with access to your device or browser profile may be able to access it.</div>
+
+      <h2>GitHub token</h2>
+      <p>If you configure the app, your GitHub fine-grained personal access token is stored in localStorage in your browser. The app uses that token as a bearer token in requests sent directly from your browser to the GitHub Models API at <code>https://models.github.ai/inference/chat/completions</code>. Avenza does not receive or store the token on a developer server.</p>
+      <p>Use a token with only the required <code>models:read</code> permission. Avoid using a token with broader permissions. You can remove the saved token in Settings; you can also clear the site’s browser storage. Do not share your device or browser profile if you need to keep the token private.</p>
+
+      <h2>AI prompts and responses</h2>
+      <p>When you send a prompt, the app sends the current conversation, selected mode instructions, and selected model directly to GitHub Models. When Digital Twin mode is active, the goals, notes, and preferences you saved in that browser are also included in the request. Do not include information you are not comfortable sending to GitHub. GitHub’s handling of API requests is governed by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" rel="noopener noreferrer">GitHub’s Privacy Statement</a> and its applicable service terms.</p>
+      <p>Conversation messages are held in memory for the active page session to maintain context. The app does not save chat history to localStorage. Closing or refreshing the page clears that in-memory conversation.</p>
+
+      <h2>Digital Twin and exports</h2>
+      <p>Digital Twin goals, notes, and preferences are saved in localStorage on your device. They are only added to AI requests while Digital Twin mode is selected. You may export or import this information as a JSON file. Exported files are saved by your browser to a location you choose and are outside the app’s control; protect or delete them as appropriate. Your GitHub token is never included in the Digital Twin export.</p>
+
+      <h2>Voice features</h2>
+      <p>Voice recognition and speech playback use browser-provided Web Speech APIs when supported. Recognition may be processed by your browser or its provider, according to their privacy practices. Microphone permission is controlled by your browser. You can type instead, and voice input is hidden when speech recognition is unavailable.</p>
+
+      <h2>Offline use and storage</h2>
+      <p>The service worker caches the app shell pages for offline access. Cached files do not include your token or Digital Twin. AI features require an internet connection and an authorized token. The app itself does not use cookies or third-party analytics.</p>
+
+      <h2>Your choices</h2>
+      <p>You can remove your token in Settings, edit or clear your Digital Twin there, delete exported files, or clear this site’s data in your browser settings. Uninstalling the PWA may not automatically clear its browser storage; use the browser’s site-data controls to remove it.</p>
+
+      <h2>Changes and contact</h2>
+      <p>This policy may be updated when the app’s behavior changes. For questions about the project, use the contact or issue link provided by the repository that distributes this app.</p>
+    </article>
+    <footer><a href="./index.html">Avenza AI</a> · Your data stays in your hands.</footer>
+  </main>
+</body>
+</html>
