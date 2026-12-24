@@ -52,9 +52,10 @@
 
       <h2>Offline use and storage</h2>
       <p>The service worker caches the app shell pages for offline access. Cached files do not include your token or Digital Twin. AI features require an internet connection and an authorized token. The app itself does not use cookies or third-party analytics.</p>
+      <p>On Android, the native app displays this same Pages app in Android System WebView. The WebView keeps its site storage separate from Chrome’s storage; data saved in the Android app is not automatically shared with the Chrome browser or the installed PWA. The wrapper requests microphone access only when you use voice input. Image selection uses Android’s system file picker and does not give the app general camera access.</p>
 
       <h2>Your choices</h2>
-      <p>You can remove your token in Settings, edit or clear your Digital Twin there, delete exported files, or clear this site’s data in your browser settings. Uninstalling the PWA may not automatically clear its browser storage; use the browser’s site-data controls to remove it.</p>
+      <p>You can remove your token in Settings, edit or clear your Digital Twin there, delete exported files, or clear this site’s data in your browser settings. On Android, clear the app’s storage in Android system settings to remove its separate WebView data. Uninstalling the PWA may not automatically clear its browser storage; use the browser’s site-data controls to remove it.</p>
 
       <h2>Changes and contact</h2>
       <p>This policy may be updated when the app’s behavior changes. For questions about the project, use the contact or issue link provided by the repository that distributes this app.</p>
