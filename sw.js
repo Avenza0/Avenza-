@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "avenza-ai-v1";
+const CACHE_NAME = "avenza-ai-v2";
 const APP_SHELL = ["./index.html", "./manifest.json", "./privacy.html"];
 
 self.addEventListener("install", (event) => {
