@@ -1,13 +1,14 @@
 {
   "name": "Avenza AI",
   "short_name": "Avenza",
+  "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#05070a",
   "theme_color": "#00f0ff",
-  "description": "A private, voice-ready AI workspace powered by GitHub Models.",
+  "description": "Next-generation voice and vision AI personal mentor and daily execution engine.",
   "icons": [
     {
       "src": "./icon-192.png",
